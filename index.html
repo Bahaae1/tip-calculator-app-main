@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Tip calculator app</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">
+      <h2>spli</h2>
+      <h2>tter</h2>
+    </div>
+    
+    <div class="content">
+      <div class="text">
+        <span id="hidn">يجب عليك ادخال جميع البيانات ولا تكون صفر</span>
+        <div class="bill">
+          <label for="">Bill</label>
+          <input dir="rtl" type="text" placeholder="0" id="bill">
+        </div>
+        <div class="select-tip">
+          <label for="">Select Tip %</label>
+          <div class="grid">
+              <span class="count-tip ">5%</span>
+              <span class="count-tip mg">10%</span>
+              <span class="count-tip">15%</span>
+              <span class="count-tip">25%</span>
+              <span class="count-tip mg">50%</span>
+              <input id="custom" type="text" placeholder="Custom">
+          </div>
+        </div>
+        <div class="bill number-of-people">
+          <label for=""> Number of People</label>
+          <input dir="rtl" type="text" placeholder="0" id="number-of-people">
+        </div>
+      </div>
+      <div class="result">
+        <div class="tip-mount">
+          <div class="text">
+            <h4>Tip Amount</h4>
+            <span>/ person</span>
+          </div>
+          <div class="number">
+            <span id="tip">$0.00</span>
+          </div>
+        </div>
+        <div class="tip-mount Total">
+          <div class="text">
+            <h4>Total</h4>
+            <span>/ person</span>
+          </div>
+          <div class="number">
+            <span id="total">$0.00</span>
+          </div>
+        </div>
+        <button onclick="result()">Reset</button>
+      </div>
+
+    </div>
+  </div>
+
+
+
+
+
+
+  <!-- Bill
+
+  Select Tip %
+  5%
+  10%
+  15%
+  25%
+  50%
+  Custom
+
+  Number of People
+
+  Tip Amount
+  / person
+
+  Total
+  / person
+
+  Reset -->
+  
+
+  <script src="js/main.js"></script>
+</body>
+</html>
