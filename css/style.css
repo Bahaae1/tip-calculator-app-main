@@ -52,7 +52,7 @@ body {
     font-weight: bold;
 }
 .select-tip{
-    margin-top: 30px;
+    margin-top: 20px;
 }
 .select-tip label{
     display: block;
@@ -173,10 +173,15 @@ body {
         top: 10%;
     }
     .content {
-        width: 300px;
-        height: 100%;
+        width: 85%;
+        height: 88%;
         flex-direction: column;
         margin-top: 35%;
-        margin-bottom: 50px;
-}
+    }
+    .text{
+        flex-basis: 42%;
+    }
+    .result{
+        flex-grow: 0;
+    }
 }
